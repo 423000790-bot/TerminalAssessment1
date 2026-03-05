@@ -47,14 +47,15 @@
             // 
             // txtFirstName
             // 
-            this.txtFirstName.Location = new System.Drawing.Point(97, 30);
+            this.txtFirstName.Location = new System.Drawing.Point(57, 38);
             this.txtFirstName.Name = "txtFirstName";
             this.txtFirstName.Size = new System.Drawing.Size(100, 20);
             this.txtFirstName.TabIndex = 0;
             // 
             // btnCompute
             // 
-            this.btnCompute.Location = new System.Drawing.Point(16, 184);
+            this.btnCompute.Font = new System.Drawing.Font("Times New Roman", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnCompute.Location = new System.Drawing.Point(12, 172);
             this.btnCompute.Name = "btnCompute";
             this.btnCompute.Size = new System.Drawing.Size(75, 23);
             this.btnCompute.TabIndex = 1;
@@ -65,43 +66,45 @@
             // lblResult
             // 
             this.lblResult.AutoSize = true;
-            this.lblResult.Location = new System.Drawing.Point(12, 225);
+            this.lblResult.Font = new System.Drawing.Font("Times New Roman", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblResult.Location = new System.Drawing.Point(12, 213);
             this.lblResult.Name = "lblResult";
-            this.lblResult.Size = new System.Drawing.Size(37, 13);
+            this.lblResult.Size = new System.Drawing.Size(46, 19);
             this.lblResult.TabIndex = 2;
             this.lblResult.Text = "Result";
             // 
             // txtLastName
             // 
-            this.txtLastName.Location = new System.Drawing.Point(97, 56);
+            this.txtLastName.Location = new System.Drawing.Point(72, 62);
             this.txtLastName.Name = "txtLastName";
             this.txtLastName.Size = new System.Drawing.Size(100, 20);
             this.txtLastName.TabIndex = 3;
             // 
             // txtPrelim
             // 
-            this.txtPrelim.Location = new System.Drawing.Point(97, 82);
+            this.txtPrelim.Location = new System.Drawing.Point(97, 88);
             this.txtPrelim.Name = "txtPrelim";
             this.txtPrelim.Size = new System.Drawing.Size(100, 20);
             this.txtPrelim.TabIndex = 4;
             // 
             // txtMidterm
             // 
-            this.txtMidterm.Location = new System.Drawing.Point(97, 108);
+            this.txtMidterm.Location = new System.Drawing.Point(114, 114);
             this.txtMidterm.Name = "txtMidterm";
             this.txtMidterm.Size = new System.Drawing.Size(100, 20);
             this.txtMidterm.TabIndex = 5;
             // 
             // txtFinal
             // 
-            this.txtFinal.Location = new System.Drawing.Point(97, 134);
+            this.txtFinal.Location = new System.Drawing.Point(88, 138);
             this.txtFinal.Name = "txtFinal";
             this.txtFinal.Size = new System.Drawing.Size(100, 20);
             this.txtFinal.TabIndex = 6;
             // 
             // btnClear
             // 
-            this.btnClear.Location = new System.Drawing.Point(97, 184);
+            this.btnClear.Font = new System.Drawing.Font("Times New Roman", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnClear.Location = new System.Drawing.Point(97, 172);
             this.btnClear.Name = "btnClear";
             this.btnClear.Size = new System.Drawing.Size(75, 23);
             this.btnClear.TabIndex = 7;
@@ -118,45 +121,50 @@
             // label1
             // 
             this.label1.AutoSize = true;
+            this.label1.Font = new System.Drawing.Font("Times New Roman", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label1.Location = new System.Drawing.Point(12, 37);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(38, 13);
+            this.label1.Size = new System.Drawing.Size(49, 19);
             this.label1.TabIndex = 8;
             this.label1.Text = "Name:";
             // 
             // label2
             // 
             this.label2.AutoSize = true;
+            this.label2.Font = new System.Drawing.Font("Times New Roman", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label2.Location = new System.Drawing.Point(12, 63);
             this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(52, 13);
+            this.label2.Size = new System.Drawing.Size(65, 19);
             this.label2.TabIndex = 9;
             this.label2.Text = "Surname:";
             // 
             // label3
             // 
             this.label3.AutoSize = true;
+            this.label3.Font = new System.Drawing.Font("Times New Roman", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label3.Location = new System.Drawing.Point(12, 89);
             this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(70, 13);
+            this.label3.Size = new System.Drawing.Size(92, 19);
             this.label3.TabIndex = 10;
             this.label3.Text = "Prelim Grade:";
             // 
             // label4
             // 
             this.label4.AutoSize = true;
+            this.label4.Font = new System.Drawing.Font("Times New Roman", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label4.Location = new System.Drawing.Point(12, 115);
             this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(79, 13);
+            this.label4.Size = new System.Drawing.Size(106, 19);
             this.label4.TabIndex = 11;
             this.label4.Text = "Midterm Grade:";
             // 
             // label5
             // 
             this.label5.AutoSize = true;
+            this.label5.Font = new System.Drawing.Font("Times New Roman", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label5.Location = new System.Drawing.Point(12, 137);
             this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(64, 13);
+            this.label5.Size = new System.Drawing.Size(83, 19);
             this.label5.TabIndex = 12;
             this.label5.Text = "Final Grade:";
             // 
